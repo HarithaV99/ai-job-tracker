@@ -1,0 +1,24 @@
+# Environment
+.env
+*.env.local
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# Node / React
+node_modules/
+build/
+.DS_Store
+npm-debug.log*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Docker volumes
+postgres_data/

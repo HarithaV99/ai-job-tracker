@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-job-tracker
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/jobtracker}
+    username: ${SPRING_DATASOURCE_USERNAME:haritha}
+    password: ${SPRING_DATASOURCE_PASSWORD:haritha123}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+jwt:
+  secret: ${JWT_SECRET:haritha-job-tracker-secret-key-2025-ai-powered}
+
+openai:
+  api:
+    key: ${OPENAI_API_KEY:demo-mode}
+
+logging:
+  level:
+    com.haritha: INFO
